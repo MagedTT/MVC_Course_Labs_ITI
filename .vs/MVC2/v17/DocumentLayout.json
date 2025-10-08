@@ -1,0 +1,409 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ITI\\C#\\MVC\\MVC2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|d:\\iti\\c#\\mvc\\mvc2\\mvc2\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|solutionrelative:mvc2\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|d:\\iti\\c#\\mvc\\mvc2\\mvc2\\middlewares\\filters\\exceptionhandlefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|solutionrelative:mvc2\\middlewares\\filters\\exceptionhandlefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|d:\\iti\\c#\\mvc\\mvc2\\mvc2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|solutionrelative:mvc2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|d:\\iti\\c#\\mvc\\mvc2\\mvc2\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|solutionrelative:mvc2\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|d:\\iti\\c#\\mvc\\mvc2\\mvc2\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|solutionrelative:mvc2\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|d:\\iti\\c#\\mvc\\mvc2\\mvc2\\views\\department\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|solutionrelative:mvc2\\views\\department\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|d:\\iti\\c#\\mvc\\mvc2\\mvc2\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|solutionrelative:mvc2\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|d:\\iti\\c#\\mvc\\mvc2\\mvc2\\views\\department\\add2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|solutionrelative:mvc2\\views\\department\\add2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|d:\\iti\\c#\\mvc\\mvc2\\mvc2\\addfooterfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|solutionrelative:mvc2\\addfooterfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|d:\\iti\\c#\\mvc\\mvc2\\mvc2\\views\\department\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|solutionrelative:mvc2\\views\\department\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|d:\\iti\\c#\\mvc\\mvc2\\mvc2\\checklocationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|solutionrelative:mvc2\\checklocationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|d:\\iti\\c#\\mvc\\mvc2\\mvc2\\checkuserfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|solutionrelative:mvc2\\checkuserfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|d:\\iti\\c#\\mvc\\mvc2\\mvc2\\views\\course\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|solutionrelative:mvc2\\views\\course\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|d:\\iti\\c#\\mvc\\mvc2\\mvc2\\controllers\\instructorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|solutionrelative:mvc2\\controllers\\instructorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|d:\\iti\\c#\\mvc\\mvc2\\mvc2\\views\\instructor\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|solutionrelative:mvc2\\views\\instructor\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|d:\\iti\\c#\\mvc\\mvc2\\mvc2\\views\\shared\\_instructorformpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|solutionrelative:mvc2\\views\\shared\\_instructorformpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|d:\\iti\\c#\\mvc\\mvc2\\mvc2\\models\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|solutionrelative:mvc2\\models\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|d:\\iti\\c#\\mvc\\mvc2\\mvc2\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|solutionrelative:mvc2\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|d:\\iti\\c#\\mvc\\mvc2\\mvc2\\views\\student\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|solutionrelative:mvc2\\views\\student\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|d:\\iti\\c#\\mvc\\mvc2\\mvc2\\views\\student\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|solutionrelative:mvc2\\views\\student\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|d:\\iti\\c#\\mvc\\mvc2\\mvc2\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|solutionrelative:mvc2\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|d:\\iti\\c#\\mvc\\mvc2\\mvc2\\models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|solutionrelative:mvc2\\models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|d:\\iti\\c#\\mvc\\mvc2\\mvc2\\views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5EE1E0F3-750E-4B8C-8BBD-8BAEA82382EE}|MVC2\\MVC2.csproj|solutionrelative:mvc2\\views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "MVC2\\Controllers\\StudentController.cs",
+              "ToolTip": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "MVC2\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAHAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T15:54:27.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "MVC2\\Controllers\\DepartmentController.cs",
+              "ToolTip": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "MVC2\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAIwH0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T10:31:43.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExceptionHandleFilter.cs",
+              "DocumentMoniker": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Middlewares\\Filters\\ExceptionHandleFilter.cs",
+              "RelativeDocumentMoniker": "MVC2\\Middlewares\\Filters\\ExceptionHandleFilter.cs",
+              "ToolTip": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Middlewares\\Filters\\ExceptionHandleFilter.cs",
+              "RelativeToolTip": "MVC2\\Middlewares\\Filters\\ExceptionHandleFilter.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAcwD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T15:51:59.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Department\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC2\\Views\\Department\\Index.cshtml",
+              "ToolTip": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Department\\Index.cshtml",
+              "RelativeToolTip": "MVC2\\Views\\Department\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAcwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T10:34:28.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Program.cs",
+              "RelativeDocumentMoniker": "MVC2\\Program.cs",
+              "ToolTip": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Program.cs",
+              "RelativeToolTip": "MVC2\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAIAwwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T16:25:16.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "MVC2\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "MVC2\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwBIAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T16:10:47.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Department\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MVC2\\Views\\Department\\Delete.cshtml",
+              "ToolTip": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Department\\Delete.cshtml",
+              "RelativeToolTip": "MVC2\\Views\\Department\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T15:59:35.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Add2.cshtml",
+              "DocumentMoniker": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Department\\Add2.cshtml",
+              "RelativeDocumentMoniker": "MVC2\\Views\\Department\\Add2.cshtml",
+              "ToolTip": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Department\\Add2.cshtml",
+              "RelativeToolTip": "MVC2\\Views\\Department\\Add2.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAcwB0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T15:12:30.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CheckUserFilter.cs",
+              "DocumentMoniker": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\CheckUserFilter.cs",
+              "RelativeDocumentMoniker": "MVC2\\CheckUserFilter.cs",
+              "ToolTip": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\CheckUserFilter.cs",
+              "RelativeToolTip": "MVC2\\CheckUserFilter.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T14:25:20.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddFooterFilter.cs",
+              "DocumentMoniker": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\AddFooterFilter.cs",
+              "RelativeDocumentMoniker": "MVC2\\AddFooterFilter.cs",
+              "ToolTip": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\AddFooterFilter.cs",
+              "RelativeToolTip": "MVC2\\AddFooterFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T15:33:42.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Instructor.cs",
+              "DocumentMoniker": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Models\\Instructor.cs",
+              "RelativeDocumentMoniker": "MVC2\\Models\\Instructor.cs",
+              "ToolTip": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Models\\Instructor.cs",
+              "RelativeToolTip": "MVC2\\Models\\Instructor.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAzwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T13:49:24.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Department\\Add.cshtml",
+              "RelativeDocumentMoniker": "MVC2\\Views\\Department\\Add.cshtml",
+              "ToolTip": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Department\\Add.cshtml",
+              "RelativeToolTip": "MVC2\\Views\\Department\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T10:33:28.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CheckLocationFilter.cs",
+              "DocumentMoniker": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\CheckLocationFilter.cs",
+              "RelativeDocumentMoniker": "MVC2\\CheckLocationFilter.cs",
+              "ToolTip": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\CheckLocationFilter.cs",
+              "RelativeToolTip": "MVC2\\CheckLocationFilter.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T15:11:15.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Course\\Error.cshtml",
+              "RelativeDocumentMoniker": "MVC2\\Views\\Course\\Error.cshtml",
+              "ToolTip": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Course\\Error.cshtml",
+              "RelativeToolTip": "MVC2\\Views\\Course\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-03T07:39:51.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "InstructorController.cs",
+              "DocumentMoniker": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Controllers\\InstructorController.cs",
+              "RelativeDocumentMoniker": "MVC2\\Controllers\\InstructorController.cs",
+              "ToolTip": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Controllers\\InstructorController.cs",
+              "RelativeToolTip": "MVC2\\Controllers\\InstructorController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAAAGMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T13:49:11.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_InstructorFormPartial.cshtml",
+              "DocumentMoniker": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Shared\\_InstructorFormPartial.cshtml",
+              "RelativeDocumentMoniker": "MVC2\\Views\\Shared\\_InstructorFormPartial.cshtml",
+              "ToolTip": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Shared\\_InstructorFormPartial.cshtml",
+              "RelativeToolTip": "MVC2\\Views\\Shared\\_InstructorFormPartial.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAcwDcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T09:42:34.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC2\\Views\\Student\\Index.cshtml",
+              "ToolTip": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "MVC2\\Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T10:56:08.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Student\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MVC2\\Views\\Student\\Delete.cshtml",
+              "ToolTip": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Student\\Delete.cshtml",
+              "RelativeToolTip": "MVC2\\Views\\Student\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T10:58:19.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Student\\Add.cshtml",
+              "RelativeDocumentMoniker": "MVC2\\Views\\Student\\Add.cshtml",
+              "ToolTip": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Student\\Add.cshtml",
+              "RelativeToolTip": "MVC2\\Views\\Student\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T11:18:23.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Student\\Details.cshtml",
+              "RelativeDocumentMoniker": "MVC2\\Views\\Student\\Details.cshtml",
+              "ToolTip": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Student\\Details.cshtml",
+              "RelativeToolTip": "MVC2\\Views\\Student\\Details.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T15:23:08.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Enrollment.cs",
+              "DocumentMoniker": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Models\\Enrollment.cs",
+              "RelativeDocumentMoniker": "MVC2\\Models\\Enrollment.cs",
+              "ToolTip": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Models\\Enrollment.cs",
+              "RelativeToolTip": "MVC2\\Models\\Enrollment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T10:48:35.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Instructor\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MVC2\\Views\\Instructor\\Delete.cshtml",
+              "ToolTip": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Instructor\\Delete.cshtml",
+              "RelativeToolTip": "MVC2\\Views\\Instructor\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T09:41:01.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Department\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MVC2\\Views\\Department\\Edit.cshtml",
+              "ToolTip": "D:\\ITI\\C#\\MVC\\MVC2\\MVC2\\Views\\Department\\Edit.cshtml",
+              "RelativeToolTip": "MVC2\\Views\\Department\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T10:34:15.013Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
